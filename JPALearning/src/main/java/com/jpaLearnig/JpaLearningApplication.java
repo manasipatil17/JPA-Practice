@@ -8,6 +8,7 @@ public class JpaLearningApplication {
 
 	public static void main(String[] args) {
 		SpringApplication.run(JpaLearningApplication.class, args);
+	System.err.println("Application Started..");
 	}
 
 }

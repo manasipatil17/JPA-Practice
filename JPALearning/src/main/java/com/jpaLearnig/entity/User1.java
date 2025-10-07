@@ -1,7 +1,17 @@
 package com.jpaLearnig.entity;
 
-public class User {
+import jakarta.persistence.Entity;
+import jakarta.persistence.GeneratedValue;
+import jakarta.persistence.GenerationType;
+import jakarta.persistence.Id;
+import jakarta.persistence.Table;
 
+@Entity
+@Table(name="user1")
+public class User1 {
+
+	@Id
+	@GeneratedValue //(strategy = GenerationType.IDENTITY)
 	private long id;
 	private String name;
 	private String role;
@@ -23,7 +33,7 @@ public class User {
 	public void setRole(String role) {
 		this.role = role;
 	}
-	public User(String name, String role) {
+	public User1(String name, String role) {
 		super();
 		this.name = name;
 		this.role = role;
@@ -32,7 +42,7 @@ public class User {
 	public String toString() {
 		return "User [id=" + id + ", name=" + name + ", role=" + role + "]";
 	}
-	public User() {
+	public User1() {
 		
 	}
 	
